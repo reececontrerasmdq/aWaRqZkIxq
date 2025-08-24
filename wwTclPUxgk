@@ -1,0 +1,25 @@
+import random
+
+# Generate a random list of 10 numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Print the list of numbers
+print("Random numbers:", numbers)
+
+# Calculate the sum of the numbers
+total = sum(numbers)
+print("Sum of numbers:", total)
+
+# Sort the numbers in ascending order
+numbers.sort()
+print("Sorted numbers:", numbers)
+
+# Generate a random integer between 1 and 10
+random_int = random.randint(1, 10)
+print("Random integer:", random_int)
+
+# Check if the random integer is in the list of numbers
+if random_int in numbers:
+    print("Random integer is in the list")
+else:
+    print("Random integer is not in the list")
